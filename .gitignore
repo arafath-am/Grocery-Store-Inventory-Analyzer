@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Local files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated outputs
+outputs/*.csv
+outputs/*.png
+!outputs/.gitkeep
