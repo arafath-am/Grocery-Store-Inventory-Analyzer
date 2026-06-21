@@ -208,40 +208,6 @@ This report shows which categories are performing better based on:
 - average units sold per product
 - inventory value
 
-## Generate fresh sample data
-
-The repo already includes sample data, so you do not need this step. But if you want a fresh dataset:
-
-```bash
-python scripts/generate_sample_data.py
-```
-
-This will overwrite the files inside `data/`.
-
-## Run tests
-
-```bash
-pytest
-```
-
-The tests check core logic like low-stock detection, expiry risk calculation, and reorder quantity generation.
-
-## Why this project is good for GitHub
-
-This project is simple enough that someone can actually understand it, but it is not too tiny. It shows:
-
-- Data cleaning
-- Pandas joins
-- Aggregations
-- Rolling averages
-- Basic forecasting logic
-- Business rule implementation
-- Report generation
-- CLI usage
-- Testing
-- Clean folder structure
-
-For a CS grad portfolio, this is honestly a nice project because it connects programming with business thinking. It is not just “I trained a model.” It shows you can take messy-ish operational data and produce useful outputs. Employers like that because, tragically, companies still run on spreadsheets and chaos.
 
 ## Possible future improvements
 
@@ -256,10 +222,4 @@ Some useful next steps:
 - Add forecast using Prophet or scikit-learn
 - Deploy dashboard on Render or Streamlit Cloud
 
-## Interview explanation
 
-You can explain the project like this:
-
-> I built a grocery inventory analyzer using Pandas and NumPy. It reads inventory, sales, and supplier data, cleans and joins them, then generates business reports like low-stock items, expiry risk, category performance, and reorder recommendations. I used rolling averages to estimate product demand and combined that with supplier lead time and safety stock to recommend reorder quantities. I also added charts, tests, and a CLI so the project can run like a small real-world data tool instead of just a notebook.
-
-That is a clean answer. Not too dramatic. Not too tiny. Just useful.
